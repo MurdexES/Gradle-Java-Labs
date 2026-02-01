@@ -1,0 +1,24 @@
+# Ignore Gradle build output directory
+build
+
+# Ignore Kotlin plugin data
+.kotlin
+
+# Gradle
+.gradle/
+build/
+
+# Gradle wrapper logs
+**/build/
+
+# Java
+*.class
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
